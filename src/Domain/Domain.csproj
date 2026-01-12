@@ -9,4 +9,10 @@
     <PackageReference Include="MediatR" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Entities\Comment\" />
+    <Folder Include="Entities\AuditLog\" />
+    <Folder Include="Entities\Ticket\" />
+  </ItemGroup>
+
 </Project>
